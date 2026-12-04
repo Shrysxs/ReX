@@ -93,7 +93,7 @@ export default function ResultsPanel({
       {isLargeInput && (
         <div className="mb-4 p-3 border border-gray-800">
           <p className="text-sm text-yellow-500">
-            ⚠️ Large input — highlighting may be slow
+            Warning: large input — highlighting may be slow
           </p>
         </div>
       )}
@@ -102,7 +102,7 @@ export default function ResultsPanel({
       <div className="bg-black border border-gray-800 p-4 min-h-[120px] font-mono whitespace-pre-wrap text-sm max-h-[300px] overflow-y-auto">
         {regexError ? (
           <div className="flex items-center justify-center h-full">
-            <p className="text-red-400 italic">✗ Invalid regex pattern</p>
+            <p className="text-red-400 italic">Invalid regex pattern</p>
           </div>
         ) : !testString ? (
           <div className="flex items-center justify-center h-full">
@@ -165,7 +165,7 @@ export default function ResultsPanel({
       {regexError && (
         <div className="mt-4 p-3 border border-gray-800">
           <p className="text-red-400 text-sm">
-            ✗ {regexError}
+            Error: {regexError}
           </p>
         </div>
       )}

@@ -168,7 +168,7 @@ export default function AIChatPanel({ regex, flags, testString }: AIChatPanelPro
       {/* Error Banner */}
       {error && (
         <div className="mt-3 border border-gray-800 text-red-400 px-3 py-2 flex items-center gap-2">
-          <span className="text-sm">✗</span>
+          <span className="text-sm">x</span>
           <span className="text-sm font-mono">{error}</span>
         </div>
       )}

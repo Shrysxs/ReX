@@ -69,7 +69,7 @@ export default function RegexInput({ pattern, setPattern, flags, setFlags, error
               className="px-3 py-1 text-xs bg-gray-800 text-white border border-gray-700 hover:bg-gray-700 focus:outline-none transition-colors"
               disabled={!regexPreview}
             >
-              {copySuccess ? '✓' : 'copy'}
+              {copySuccess ? 'copied' : 'copy'}
             </button>
           )}
         </div>
@@ -87,7 +87,7 @@ export default function RegexInput({ pattern, setPattern, flags, setFlags, error
         {/* Error Display */}
         {error && (
           <div className="mt-2 flex items-center">
-            <span className="text-red-500 mr-2">✗</span>
+            <span className="text-red-500 mr-2">Error:</span>
             <span className="text-red-400 text-sm">{error}</span>
           </div>
         )}
